@@ -1,0 +1,90 @@
+{
+ "id": "44-4-1",
+ "bacaan": {
+  "b": 44,
+  "c": 4,
+  "v1": 1,
+  "v2": 12
+ },
+ "tema": "Diperhitungkan sebagai kebenaran",
+ "fokus": {
+  "b": 44,
+  "c": 4,
+  "v1": 3,
+  "v2": 8,
+  "key": [
+   3,
+   5
+  ]
+ },
+ "kisah": [
+  "Setelah menyatakan bahwa manusia dibenarkan oleh iman, Paulus menghadapi keberatan yang wajar: bagaimana dengan Abraham, bapa leluhur Israel? Bukankah ia orang saleh yang dibenarkan karena perbuatannya? Paulus menjawab bahwa jika Abraham dibenarkan karena perbuatan, ia punya alasan untuk bermegah, tetapi tidak di hadapan Allah (4:1–2).",
+  "Paulus mengutip Kejadian 15:6: “Abraham percaya kepada Allah dan hal itu diperhitungkan kepadanya sebagai kebenaran” (4:3). Lalu ia memakai gambaran dari dunia kerja. Upah bagi pekerja bukan hadiah, melainkan hak. Namun bagi orang yang tidak bekerja, tetapi percaya kepada Allah yang membenarkan orang tidak benar, imannya diperhitungkan sebagai kebenaran (4:4–5).",
+  "Saksi kedua adalah Daud. Paulus mengutip Mazmur 32:1–2: diberkatilah orang yang pelanggarannya diampuni dan dosanya ditutupi, yang dosanya tidak diperhitungkan Tuhan (4:7–8). Di ayat 9–12 Paulus menambahkan detail penting: Abraham dibenarkan sebelum ia disunat. Karena itu ia menjadi bapa bagi semua orang yang percaya, baik yang bersunat maupun yang tidak."
+ ],
+ "kata": [
+  {
+   "w": "logizomai",
+   "l": "Yunani · “memperhitungkan”",
+   "d": "Kata ini berasal dari dunia pembukuan dan berarti mencatat atau memasukkan sesuatu ke dalam perhitungan seseorang. Kata ini muncul berkali-kali di Roma 4. Kebenaran dicatat atas nama Abraham bukan karena ia mendapatkannya, tetapi karena Allah memperhitungkannya kepadanya."
+  },
+  {
+   "w": "misthos",
+   "l": "Yunani · “upah”",
+   "d": "Kata ini berarti bayaran untuk pekerjaan yang dilakukan. Di 4:4 Paulus memakainya untuk membedakan dua cara berhubungan dengan Allah: sebagai pekerja yang menuntut upah, atau sebagai orang yang menerima hadiah. Keselamatan termasuk yang kedua."
+  }
+ ],
+ "isu": null,
+ "hidup": [
+  "Banyak dari kita hidup dengan pola pekerja: aku harus cukup baik, cukup rajin berdoa, cukup berguna, supaya Allah menerimaku. Paulus membalik pola itu. Abraham tidak membayar kebenaran dengan kesalehannya. Ia percaya, dan Allah memperhitungkannya.",
+  "Ayat 5 mungkin salah satu kalimat paling berani dalam Alkitab: Allah “membenarkan orang tidak benar”. Itu berarti kabar baik bukan hanya untuk orang yang sudah rapi hidupnya. Kabar baik terutama untuk mereka yang tahu bahwa mereka tidak layak.",
+  "Daud mengalaminya setelah dosanya yang besar. Ia tidak memuji orang yang tidak pernah berdosa, tetapi berkata, “Diberkatilah mereka yang pelanggaran-pelanggarannya diampuni.” Malam ini kamu tidak perlu membawa daftar prestasi rohani. Cukup datang dan percaya."
+ ],
+ "tanya": "Di bagian mana kamu masih berusaha “bekerja” untuk mendapatkan penerimaan Allah, padahal Ia mengundangmu untuk percaya?",
+ "coba": "Bacalah Mazmur 32:1–2 dengan suara pelan, lalu ganti kata “orang” dengan namamu sendiri sebagai pengakuan syukur.",
+ "doa": "Allah yang membenarkan orang tidak benar, terima kasih karena kebenaran-Mu diperhitungkan kepadaku bukan karena usahaku. Aku melepaskan daftar prestasiku dan datang dengan percaya. Diberkatilah aku, karena dosaku telah Engkau ampuni. Amin.",
+ "fakta": {
+  "kind": "Fakta tokoh",
+  "title": "Paling sedikit 13 tahun sebelum sunat",
+  "text": "Argumen Paulus di Roma 4:10 dapat dihitung dari Kitab Kejadian. Abraham dinyatakan benar di Kejadian 15:6, sebelum Ismael lahir. Ismael lahir ketika Abraham berumur 86 tahun (Kejadian 16:16). Abraham baru disunat pada umur 99 tahun, ketika Ismael berumur 13 tahun (Kejadian 17:24–25). Jadi Abraham sudah dibenarkan paling sedikit 13 tahun sebelum ia menerima tanda sunat."
+ },
+ "kaitan": [
+  {
+   "b": 0,
+   "c": 15,
+   "v": [
+    6
+   ],
+   "why": "Ayat yang dikutip Paulus tentang iman Abraham."
+  },
+  {
+   "b": 18,
+   "c": 32,
+   "v": [
+    1,
+    2
+   ],
+   "why": "Daud bersyukur atas dosa yang diampuni dan ditutupi."
+  },
+  {
+   "b": 47,
+   "c": 3,
+   "v": [
+    6,
+    7
+   ],
+   "why": "Orang yang beriman disebut anak-anak Abraham."
+  }
+ ],
+ "sumber": [
+  {
+   "t": "Bible Hub: Strong’s Greek 3049 (logizomai)",
+   "u": "https://biblehub.com/greek/3049.htm"
+  },
+  {
+   "t": "Bible Hub: Thayer’s Greek 3408 (misthos)",
+   "u": "https://biblehub.com/thayers/3408.htm"
+  }
+ ],
+ "sebelumnya": "Kisah sebelumnya (Roma 3:21–31): Sekarang kebenaran Allah telah dinyatakan di luar Taurat, yaitu melalui iman kepada Yesus Kristus. Semua orang telah berdosa, tetapi dibenarkan dengan cuma-cuma oleh anugerah-Nya, sehingga tidak ada lagi alasan untuk bermegah."
+}
