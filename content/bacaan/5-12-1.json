@@ -1,0 +1,84 @@
+{
+ "id": "5-12-1",
+ "bacaan": {
+  "b": 5,
+  "c": 12,
+  "v1": 1,
+  "v2": 24
+ },
+ "tema": "Menghitung satu per satu",
+ "fokus": {
+  "b": 5,
+  "c": 12,
+  "v1": 7,
+  "v2": 12,
+  "key": [
+   7,
+   9
+  ]
+ },
+ "kisah": [
+  "Yosua 12 adalah semacam laporan penutup sebelum pembagian tanah. Bagian pertama (12:1–6) mengingatkan kemenangan di sebelah timur Sungai Yordan di bawah kepemimpinan Musa, atas Sihon raja orang Amori dan Og raja Basan. Tanah itu sudah diberikan kepada suku Ruben, Gad, dan setengah suku Manasye.",
+  "Bagian kedua (12:7–24) berisi daftar raja-raja di sebelah barat Sungai Yordan yang dikalahkan Yosua. Daftarnya sederhana dan berulang: “Raja Yerikho, satu; Raja Ai yang di dekat Betel, satu.” Polanya terus berlanjut melewati Yerusalem, Hebron, Lakhis, Gezer, Megido, sampai Tirza. Di akhir daftar, penulis menjumlahkan: “Semua raja itu berjumlah tiga puluh satu orang” (12:24).",
+  "Pasal ini mudah dilewati karena hanya berisi nama. Namun daftar seperti ini adalah cara Israel mengingat. Setiap nama mewakili satu kisah: tembok yang runtuh, hujan batu, matahari yang berhenti, dan kegagalan di Ai yang dipulihkan. Daftar ini adalah catatan kesetiaan Allah, satu per satu."
+ ],
+ "kata": [
+  {
+   "w": "ʾechad",
+   "l": "Ibrani · “satu”",
+   "d": "Kata ini diulang 31 kali dalam Yosua 12:9–24. Pengulangan ini membuat setiap kemenangan dihitung secara terpisah, bukan digabung menjadi satu angka besar. Kata yang sama muncul dalam pengakuan iman Israel di Ulangan 6:4: “TUHAN itu satu.”"
+  },
+  {
+   "w": "yerushah",
+   "l": "Ibrani · “milik, harta warisan”",
+   "d": "Kata di 12:6–7 ini berasal dari kata kerja yang berarti mengambil alih atau mewarisi. Tanah yang direbut tidak dipandang sebagai rampasan semata, tetapi sebagai warisan yang diberikan Allah sesuai janji-Nya kepada Abraham."
+  }
+ ],
+ "isu": null,
+ "hidup": [
+  "Akhir tahun adalah waktu yang baik untuk membuat “daftar raja-raja” kita sendiri. Kita mudah mengingat kegagalan dan kekhawatiran, tetapi cepat lupa pada pertolongan Allah. Mazmur 103:2 berkata, “Jangan melupakan semua kebaikan-Nya.”",
+  "Perhatikan bahwa daftar ini menyebut setiap raja satu per satu. Penulis tidak berkata “banyak raja dikalahkan”, tetapi menyebut namanya. Rasa syukur yang paling kuat biasanya spesifik: bukan sekadar “Tuhan baik tahun ini”, tetapi “Tuhan menolongku dalam hal ini, pada saat itu, melalui orang ini.”",
+  "Daftar ini juga mencatat Ai, tempat Israel pernah kalah. Kegagalan pun bisa masuk dalam daftar syukur, ketika kita melihat bagaimana Allah memulihkannya. Malam ini kamu bisa mulai menghitung, satu per satu."
+ ],
+ "tanya": "Jika kamu membuat daftar “satu, satu, satu” untuk pertolongan Tuhan sepanjang tahun ini, apa saja yang akan kamu tulis?",
+ "coba": "Ambil kertas dan tuliskan minimal tujuh pertolongan Tuhan tahun ini, masing-masing dengan kata “satu” di belakangnya, seperti Yosua 12. Simpan daftar itu untuk dibaca lagi di awal tahun.",
+ "doa": "Tuhan yang setia, Engkau telah menolongku berkali-kali tahun ini. Ajari aku tidak melupakan satu pun kebaikan-Mu. Terima kasih juga untuk kegagalan yang Engkau pulihkan. Biarlah daftar syukurku terus bertambah. Amin.",
+ "fakta": {
+  "kind": "Fakta tempat",
+  "title": "Megido dan Harmagedon",
+  "text": "Salah satu kota di daftar ini adalah Megido (12:21). Kota bertembok ini menjaga jalan utama yang menghubungkan Mesir dan Suriah, sehingga banyak pertempuran penting terjadi di sekitarnya. Nama “Harmagedon” di Wahyu 16:16 berarti “Gunung Megido”. Karena sejarah pertempurannya, Megido menjadi lambang bagi pertempuran terakhir dalam kitab Wahyu."
+ },
+ "kaitan": [
+  {
+   "b": 18,
+   "c": 103,
+   "v": [
+    2
+   ],
+   "why": "Jangan melupakan semua kebaikan-Nya."
+  },
+  {
+   "b": 8,
+   "c": 7,
+   "v": [
+    12
+   ],
+   "why": "Samuel mendirikan batu Eben-Haezer: sampai di sini TUHAN menolong kita."
+  },
+  {
+   "b": 18,
+   "c": 40,
+   "v": [
+    6
+   ],
+   "why": "Perbuatan-perbuatan Allah terlalu banyak untuk dihitung."
+  }
+ ],
+ "sumber": [
+  {
+   "t": "ESV Global Study Bible: Fact, Megiddo",
+   "u": "https://www.esv.org/resources/esv-global-study-bible/facts-joshua-13"
+  }
+ ],
+ "sebelumnya": "Kisah sebelumnya (Yosua 11): Raja-raja di utara bersekutu dengan tentara yang sangat banyak, kuda, dan kereta. TUHAN berkata, “Jangan takut”, dan memerintahkan agar kuda-kuda dilumpuhkan dan kereta dibakar. Setelah masa perang yang panjang, negeri itu tenteram."
+}
