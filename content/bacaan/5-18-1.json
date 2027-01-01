@@ -1,0 +1,92 @@
+{
+ "id": "5-18-1",
+ "bacaan": {
+  "b": 5,
+  "c": 18,
+  "v1": 1,
+  "v2": 10
+ },
+ "tema": "Berapa lama lagi?",
+ "fokus": {
+  "b": 5,
+  "c": 18,
+  "v1": 1,
+  "v2": 6,
+  "key": [
+   3
+  ]
+ },
+ "kisah": [
+  "Seluruh umat Israel berkumpul di Silo dan mendirikan Kemah Pertemuan di sana (18:1). Silo, di tengah wilayah Efraim, menjadi pusat ibadah Israel untuk waktu yang panjang. Negeri itu sudah takluk, tetapi tujuh suku belum menerima bagian mereka (18:2).",
+  "Yosua menegur mereka: “Berapa lama lagi kamu berlambat-lambat untuk pergi menguasai daerah yang telah TUHAN, Allah nenek moyangmu, berikan kepadamu?” (18:3). Tanah itu sudah diberikan. Yang belum ada adalah langkah mereka untuk menerimanya.",
+  "Yosua lalu memberi langkah yang sangat praktis. Setiap suku menunjuk tiga orang untuk menelusuri dan mencatat keadaan negeri, membaginya menjadi tujuh bagian, lalu membawanya kembali (18:4–6). Orang-orang itu pergi, mencatat kota-kota dalam sebuah kitab, lalu kembali ke Silo. Di sana Yosua membuang undi di hadapan TUHAN (18:8–10)."
+ ],
+ "kata": [
+  {
+   "w": "raphah",
+   "l": "Ibrani · “lemah, mengendur, berlambat-lambat”",
+   "d": "Kata di 18:3 ini berarti tangan yang lemas atau semangat yang mengendur. Kata yang sama dipakai di Amsal 18:9 untuk orang yang bermalas-malasan dalam pekerjaannya. Masalah tujuh suku itu bukan musuh yang kuat, tetapi semangat yang kendur."
+  },
+  {
+   "w": "Shiloh",
+   "l": "Ibrani · nama tempat",
+   "d": "Silo terletak di pegunungan Efraim, di sebelah utara Betel. Di sini Kemah Pertemuan berdiri pada masa para hakim. Hana berdoa di Silo (1 Samuel 1), dan di sini Samuel kecil dipanggil Allah. Kelak Yeremia 7:12 memakai Silo sebagai peringatan bahwa tempat ibadah pun bisa ditinggalkan Allah bila umat-Nya tidak setia."
+  }
+ ],
+ "isu": null,
+ "hidup": [
+  "Pertanyaan Yosua di ayat 3 terasa pas untuk awal tahun: berapa lama lagi kamu berlambat-lambat? Tujuh suku itu tidak menolak janji Allah. Mereka hanya menunda. Mungkin mereka merasa nyaman di perkemahan, atau takut pada tugas yang belum jelas.",
+  "Perhatikan cara Yosua menolong mereka. Ia tidak hanya menegur, tetapi memecah tugas besar menjadi langkah-langkah kecil: pilih tiga orang, telusuri, catat, bagi tujuh, kembali. Menunda sering terjadi karena sesuatu terasa terlalu besar. Memecahnya menjadi langkah kecil membuat kita bisa mulai.",
+  "Semua itu dilakukan “di hadapan TUHAN” di Silo, tempat ibadah. Rencana dan kerja keras mereka berakar pada penyembahan. Kamu bisa memulai tahun ini dengan cara yang sama: membawa rencanamu ke hadapan Tuhan sebelum melangkah."
+ ],
+ "tanya": "Janji atau panggilan apa yang selama ini kamu tunda, dan apa yang membuatmu berlambat-lambat?",
+ "coba": "Ambil satu hal yang kamu tunda. Pecah menjadi tiga langkah kecil, lalu kerjakan langkah pertama besok.",
+ "doa": "TUHAN, aku mengaku sering berlambat-lambat menerima apa yang sudah Engkau berikan. Ampuni aku karena semangat yang mengendur. Di awal tahun ini, tolonglah aku melangkah, satu langkah kecil demi satu langkah kecil, di hadapan-Mu. Amin.",
+ "fakta": {
+  "kind": "Fakta arkeologi",
+  "title": "Penggalian di Silo",
+  "text": "Reruntuhan Silo, yang kini disebut Tel Shilo, sudah digali sejak 1920-an. Ekspedisi Denmark menggali di sana pada 1922–1932, lalu Israel Finkelstein memimpin penggalian pada 1980-an. Para arkeolog menemukan sisa permukiman dan gudang-gudang tempayan dari masa para hakim, serta lapisan kehancuran akibat kebakaran. Namun bukti langsung tentang lokasi Kemah Pertemuan belum ditemukan secara pasti."
+ },
+ "kaitan": [
+  {
+   "b": 8,
+   "c": 1,
+   "v": [
+    3
+   ],
+   "why": "Elkana beribadah tahunan di Silo."
+  },
+  {
+   "b": 23,
+   "c": 7,
+   "v": [
+    12
+   ],
+   "why": "Silo menjadi peringatan bagi umat yang tidak setia."
+  },
+  {
+   "b": 49,
+   "c": 3,
+   "v": [
+    13,
+    14
+   ],
+   "why": "Melupakan yang di belakang dan terus maju ke tujuan."
+  }
+ ],
+ "sumber": [
+  {
+   "t": "Jewish Virtual Library: Tel Shilo",
+   "u": "https://jewishvirtuallibrary.org/tel-shilo"
+  },
+  {
+   "t": "Bible Hub: Strong’s Hebrew 7503 (raphah)",
+   "u": "https://biblehub.com/hebrew/7503.htm"
+  },
+  {
+   "t": "Bible Hub: Strong’s Hebrew 7887 (Shiloh)",
+   "u": "https://biblehub.com/hebrew/7887.htm"
+  }
+ ],
+ "sebelumnya": "Kisah sebelumnya (Yosua 17): Setengah suku Manasye menerima bagiannya, termasuk anak-anak perempuan Zelafehad yang mendapat milik pusaka sesuai janji TUHAN. Keturunan Yusuf mengeluh karena merasa bagiannya kurang, dan Yosua menyuruh mereka membuka hutan di pegunungan serta mengusir orang Kanaan walaupun mereka punya kereta besi."
+}
